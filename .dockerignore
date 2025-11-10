@@ -1,0 +1,51 @@
+# Ignore version control
+.git
+.gitignore
+.gitattributes
+
+# Ignore IDE files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore vendor and node_modules (will be installed in container)
+/vendor
+/node_modules
+
+# Ignore environment files
+.env.backup
+.env.local
+.env.*.local
+
+# Ignore logs
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Ignore cache
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+
+# Ignore temporary files
+*.log
+*.cache
+*.tmp
+
+# Ignore test files
+/tests
+phpunit.xml
+.phpunit.result.cache
+
+# Ignore documentation
+/docs
+README.md
+
+# Ignore Docker files (except the ones we need)
+docker-compose.override.yml
